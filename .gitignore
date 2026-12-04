@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+Virtual Environment
+myenv/
+venv/
+.venv/
+env/
+Environment variables
+.env
+.env.*
+!.env.example
+Jupyter Notebook
+.ipynb_checkpoints/
+IDE
+.vscode/
+.idea/
+Logs
+*.log
+Temporary files
+*.tmp
+.DS_Store
+PostgreSQL backups
+*.sql.gz
+*.dump
+*.backup
+Sensitive files
+secrets/
+credentials/
+</CodeBlock>

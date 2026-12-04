@@ -1,0 +1,8 @@
+BQ,Pertanyaan,Jawaban
+BQ01,Bagaimana perkembangan portofolio kredit?,Disbursement tumbuh cepat sampai 2014 (CAGR 61% 2011-2015) lalu melambat. Outstanding aktual tidak tersedia; proksi terjadwal naik +12% di 2015.
+BQ02,Produk apa yang berkontribusi paling besar?,debt_consolidation (62.4% exposure) dan credit_card (21.5%). Tenor 60 bulan menyumbang 50% dari kenaikan disbursement 2012-2015.
+BQ03,Bagaimana kualitas portofolio kredit?,"Default rate 19.6% (nilai 21.0%), default amount 1,175 juta. Delinquency tidak tersedia di data."
+BQ04,Segmen mana yang memiliki risiko tinggi?,"Grade D-G, tenor 60 bulan (default rate 31.9%), pendapatan rendah, dan employment tidak diketahui. Risiko menumpuk pada pinjaman dengan >= 3 faktor risiko (default rate 39% vs 12% tanpa faktor risiko)."
+BQ05,Bagaimana tren risiko setiap periode?,"Default rate per vintage: 15.7% (2013), 23.1% (2014), 24.9% (2015). Tahun 2016 (13.1%) belum matang. Tren bulanan ada di SQL 04 Q6."
+BQ06,Apakah pertumbuhan kredit diikuti peningkatan risiko?,"Tidak langsung. Risiko naik setelah pertumbuhan melambat: 28% kenaikan karena pergeseran komposisi, 72% karena penurunan kualitas di dalam segmen."
+BQ07,Di mana konsentrasi exposure terbesar?,"Purpose debt_consolidation (62.4%); segmen terbesar C | debt_consolidation (17.0%). Segmen exposure besar + risiko tinggi: D | debt_consolidation, E | debt_consolidation, F | debt_consolidation."

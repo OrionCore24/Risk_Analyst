@@ -8,17 +8,20 @@ myenv/
 venv/
 .venv/
 env/
+
 Environment variables
 .env
 .env.*
 !.env.example
 Jupyter Notebook
 .ipynb_checkpoints/
+
 IDE
 .vscode/
 .idea/
 Logs
 *.log
+
 Temporary files
 *.tmp
 .DS_Store
@@ -30,3 +33,8 @@ Sensitive files
 secrets/
 credentials/
 </CodeBlock>
+
+Big files
+data\raw\lending_club_loan_two.csv
+data\processed\01_lending_club_loan_cleaned.csv
+data\output\loan_cleaned.csv
